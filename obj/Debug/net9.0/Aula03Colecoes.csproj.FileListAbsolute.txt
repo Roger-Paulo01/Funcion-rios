@@ -1,0 +1,14 @@
+D:\roger_paulo\2DS\DS\Aula03Colecoes\bin\Debug\net9.0\Aula03Colecoes.exe
+D:\roger_paulo\2DS\DS\Aula03Colecoes\bin\Debug\net9.0\Aula03Colecoes.deps.json
+D:\roger_paulo\2DS\DS\Aula03Colecoes\bin\Debug\net9.0\Aula03Colecoes.runtimeconfig.json
+D:\roger_paulo\2DS\DS\Aula03Colecoes\bin\Debug\net9.0\Aula03Colecoes.dll
+D:\roger_paulo\2DS\DS\Aula03Colecoes\bin\Debug\net9.0\Aula03Colecoes.pdb
+D:\roger_paulo\2DS\DS\Aula03Colecoes\obj\Debug\net9.0\Aula03Colecoes.GeneratedMSBuildEditorConfig.editorconfig
+D:\roger_paulo\2DS\DS\Aula03Colecoes\obj\Debug\net9.0\Aula03Colecoes.AssemblyInfoInputs.cache
+D:\roger_paulo\2DS\DS\Aula03Colecoes\obj\Debug\net9.0\Aula03Colecoes.AssemblyInfo.cs
+D:\roger_paulo\2DS\DS\Aula03Colecoes\obj\Debug\net9.0\Aula03Colecoes.csproj.CoreCompileInputs.cache
+D:\roger_paulo\2DS\DS\Aula03Colecoes\obj\Debug\net9.0\Aula03Colecoes.dll
+D:\roger_paulo\2DS\DS\Aula03Colecoes\obj\Debug\net9.0\refint\Aula03Colecoes.dll
+D:\roger_paulo\2DS\DS\Aula03Colecoes\obj\Debug\net9.0\Aula03Colecoes.pdb
+D:\roger_paulo\2DS\DS\Aula03Colecoes\obj\Debug\net9.0\Aula03Colecoes.genruntimeconfig.cache
+D:\roger_paulo\2DS\DS\Aula03Colecoes\obj\Debug\net9.0\ref\Aula03Colecoes.dll
